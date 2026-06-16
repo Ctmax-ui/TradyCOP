@@ -1,0 +1,8 @@
+.custom-scrollbar::-webkit-scrollbar {width: 8px;height: 8px;}.custom-scrollbar::-webkit-scrollbar-track {border-radius: 10px;background-color: transparent;}.custom-scrollbar::-webkit-scrollbar-thumb {border-radius: 10px;background: #555;}.custom-scrollbar::-webkit-scrollbar-thumb:hover {background: #555;}
+/*Copyright meetwithdave 2025
+
+All rights reserved.
+
+This software and its source code are the exclusive property of meetwithdave. You may not copy, modify, distribute, or reverse-engineer any part of this software without express written permission.
+
+Unauthorized use is strictly prohibited.*/

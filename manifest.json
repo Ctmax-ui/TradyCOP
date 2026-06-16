@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "TradyCOP",
+  "version": "1.0.0",
+  "description": "TradeCOP is a chrome extension that lets you copy trade history from TradingView.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "64": "./assets/icon.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon.png",
+    "32": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "host_permissions": ["https://*.tradingview.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.tradingview.com/chart/*"],
+      "js": ["content/interceptor.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
